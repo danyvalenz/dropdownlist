@@ -1,0 +1,99 @@
+﻿@model dropdownlistdemo.Models.Dtos.SucursalesDTO;
+@{
+    ViewData["Title"] = "Pagina de inicio";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+
+<div class="row">
+    <div class="col-4">
+        <label for="sucursalDropdown">Sucursal</label>
+        <select id="sucursalDropdown" class="form-control">
+            <option value="">Seleccione una sucursal</option>
+            @foreach (var sucurlsal in Model.SucursalesDTOList)
+            {
+                <option value="@sucurlsal.Id">@sucurlsal.Nombre</option>
+            }
+        </select>
+    </div>
+    <div class="col-4">
+        <label for="categoriaDropdown">Categoría:</label>
+        <select id="categoriaDropdown" class="form-control" disabled>
+            <option value="">Seleccione una categoría</option>
+        </select>
+    </div>
+
+    <div class="col-4">
+        <label for="productoDropdown">Producto:</label>
+        <select id="productoDropdown" class="form-control" disabled>
+            <option value="">Seleccione un producto</option>
+        </select>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    $(document).ready(function(){
+        $("#sucursalDropdown").change(function () {
+            var sucursalId = $(this).val();
+            // console.log("idsucursal: " + sucursalId);
+
+            // Limpiar y deshabilitar los dropdowns dependientes
+            $("#categoriaDropdown").empty().append("<option value=''>Seleccione una categoría</option>").prop("disabled", true);
+            $("#productoDropdown").empty().append("<option value=''>Seleccione un producto</option>").prop("disabled", true);
+
+            if (sucursalId) {
+                // Hacer una solicitud AJAX para obtener las categorías asociadas a la sucursal seleccionada
+                $.ajax({
+                    url: "/Home/ObtenerCategorias",
+                    type: "GET",
+                    data: { sucursalId: sucursalId },
+                    success: function (categorias){
+                        // Llenar el dropdown de Categoría con las opciones obtenidas
+                        $.each(categorias, function (index, categoria) {
+                            $("#categoriaDropdown").append("<option value='" + categoria.id + "'>" + categoria.nombre + "</option>");
+                        });
+
+                        // Habilitar el dropdown de Categoría
+                        $("#categoriaDropdown").prop("disabled", false);
+                    }
+                });
+            }
+
+        });
+
+
+        // Manejar el cambio en el dropdown de Categoría
+        $("#categoriaDropdown").change(function () {
+            var categoriaId = $(this).val();
+
+            // Limpiar y deshabilitar el dropdown de Producto
+            $("#productoDropdown").empty().append("<option value=''>Seleccione un producto</option>").prop("disabled", true);
+
+            if (categoriaId) {
+                // Hacer una solicitud AJAX para obtener las categorías asociadas a la sucursal seleccionada
+                $.ajax({
+                    url: "/Home/ObtenerProductos",
+                    type: "GET",
+                    data: { categoriaId: categoriaId },
+                    success: function (productos) {
+                        // Llenar el dropdown de Producto con las opciones obtenidas
+                        $.each(productos, function (index, producto) {
+                            $("#productoDropdown").append("<option value='" + producto.id + "'>" + producto.nombre + "</option>");
+                        });
+
+                        // Habilitar el dropdown de Producto
+                        $("#productoDropdown").prop("disabled", false);
+                    }
+                });
+            }
+
+        });
+    });
+
+
+</script>

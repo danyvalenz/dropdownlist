@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|c:\\users\\daniel valenzuela\\source\\repos\\curso_c_sharp_mvc\\dropdownlistdemo\\dropdownlistdemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|solutionrelative:dropdownlistdemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|c:\\users\\daniel valenzuela\\source\\repos\\curso_c_sharp_mvc\\dropdownlistdemo\\dropdownlistdemo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|solutionrelative:dropdownlistdemo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|c:\\users\\daniel valenzuela\\source\\repos\\curso_c_sharp_mvc\\dropdownlistdemo\\dropdownlistdemo\\models\\dtos\\dropdowndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|solutionrelative:dropdownlistdemo\\models\\dtos\\dropdowndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|c:\\users\\daniel valenzuela\\source\\repos\\curso_c_sharp_mvc\\dropdownlistdemo\\dropdownlistdemo\\views\\sucursales\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|solutionrelative:dropdownlistdemo\\views\\sucursales\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|c:\\users\\daniel valenzuela\\source\\repos\\curso_c_sharp_mvc\\dropdownlistdemo\\dropdownlistdemo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|solutionrelative:dropdownlistdemo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|c:\\users\\daniel valenzuela\\source\\repos\\curso_c_sharp_mvc\\dropdownlistdemo\\dropdownlistdemo\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|solutionrelative:dropdownlistdemo\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|c:\\users\\daniel valenzuela\\source\\repos\\curso_c_sharp_mvc\\dropdownlistdemo\\dropdownlistdemo\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|solutionrelative:dropdownlistdemo\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|c:\\users\\daniel valenzuela\\source\\repos\\curso_c_sharp_mvc\\dropdownlistdemo\\dropdownlistdemo\\controllers\\sucursalescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A3FECC1-6744-47C9-B2CE-1301D4FE3ECC}|dropdownlistdemo\\dropdownlistdemo.csproj|solutionrelative:dropdownlistdemo\\controllers\\sucursalescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "dropdownlistdemo\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "dropdownlistdemo\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwDMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T17:15:17.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DropDownDto.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Models\\Dtos\\DropDownDto.cs",
+              "RelativeDocumentMoniker": "dropdownlistdemo\\Models\\Dtos\\DropDownDto.cs",
+              "ToolTip": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Models\\Dtos\\DropDownDto.cs",
+              "RelativeToolTip": "dropdownlistdemo\\Models\\Dtos\\DropDownDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:12:09.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "dropdownlistdemo\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "dropdownlistdemo\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:10:06.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Views\\Sucursales\\Index.cshtml",
+              "RelativeDocumentMoniker": "dropdownlistdemo\\Views\\Sucursales\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Views\\Sucursales\\Index.cshtml",
+              "RelativeToolTip": "dropdownlistdemo\\Views\\Sucursales\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T17:07:29.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "dropdownlistdemo\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "dropdownlistdemo\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:00:41.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoriasController.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Controllers\\CategoriasController.cs",
+              "RelativeDocumentMoniker": "dropdownlistdemo\\Controllers\\CategoriasController.cs",
+              "ToolTip": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Controllers\\CategoriasController.cs",
+              "RelativeToolTip": "dropdownlistdemo\\Controllers\\CategoriasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:00:08.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "dropdownlistdemo\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "dropdownlistdemo\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T16:58:58.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SucursalesController.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Controllers\\SucursalesController.cs",
+              "RelativeDocumentMoniker": "dropdownlistdemo\\Controllers\\SucursalesController.cs",
+              "ToolTip": "C:\\Users\\Daniel Valenzuela\\source\\repos\\Curso_C_Sharp_MVC\\dropdownlistdemo\\dropdownlistdemo\\Controllers\\SucursalesController.cs",
+              "RelativeToolTip": "dropdownlistdemo\\Controllers\\SucursalesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T16:58:38.822Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
